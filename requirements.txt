@@ -1,0 +1,11 @@
+langchain
+chromadb
+sentence-transformers
+transformers
+pymupdf
+gradio
+python-multipart
+uvicorn
+pytesseract
+pdf2image
+tqdm
